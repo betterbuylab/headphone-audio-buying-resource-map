@@ -1,0 +1,48 @@
+{
+  "website": [
+    {
+      "url": "https://www.betterbuylab.com/headphones",
+      "anchor": "Better Buy Lab category hubs",
+      "path": "/headphones"
+    },
+    {
+      "url": "https://www.betterbuylab.com/headphones/best-noise-canceling-headphones",
+      "anchor": "Better Buy Lab headphones guide",
+      "path": "/headphones/best-noise-canceling-headphones"
+    },
+    {
+      "url": "https://www.betterbuylab.com/headphones/best-wireless-earbuds",
+      "anchor": "Better Buy Lab headphones guide",
+      "path": "/headphones/best-wireless-earbuds"
+    },
+    {
+      "url": "https://www.betterbuylab.com/headphones/best-gaming-headsets",
+      "anchor": "Better Buy Lab headphones guide",
+      "path": "/headphones/best-gaming-headsets"
+    },
+    {
+      "url": "https://www.betterbuylab.com/audio",
+      "anchor": "Better Buy Lab category hubs",
+      "path": "/audio"
+    },
+    {
+      "url": "https://www.betterbuylab.com/audio/best-soundbars",
+      "anchor": "Better Buy Lab headphones guide",
+      "path": "/audio/best-soundbars"
+    }
+  ],
+  "github": [
+    {
+      "url": "https://github.com/betterbuylab/better-buy-lab-resources",
+      "anchor": "central hub"
+    },
+    {
+      "url": "https://github.com/betterbuylab/tv-buying-guide-resource-map",
+      "anchor": "tv-buying-guide-resource-map"
+    },
+    {
+      "url": "https://github.com/betterbuylab/home-theater-projector-resource-map",
+      "anchor": "home-theater-projector-resource-map"
+    }
+  ]
+}

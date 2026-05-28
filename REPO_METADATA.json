@@ -1,0 +1,31 @@
+{
+  "repoName": "headphone-audio-buying-resource-map",
+  "description": "Maps noise-canceling headphones, wireless earbuds, gaming headsets, soundbars, and audio comfort trade-offs.",
+  "homepage": "https://www.betterbuylab.com/headphones",
+  "topics": [
+    "headphones",
+    "noise-canceling",
+    "wireless-earbuds",
+    "gaming-headset",
+    "soundbar",
+    "buying-guides",
+    "betterbuylab",
+    "audio"
+  ],
+  "visibility": "public",
+  "pinnedRecommendation": false,
+  "primaryWebsitePages": [
+    "/headphones",
+    "/headphones/best-noise-canceling-headphones",
+    "/headphones/best-wireless-earbuds",
+    "/headphones/best-gaming-headsets",
+    "/audio",
+    "/audio/best-soundbars"
+  ],
+  "siblingRepos": [
+    "better-buy-lab-resources",
+    "tv-buying-guide-resource-map",
+    "home-theater-projector-resource-map"
+  ],
+  "complianceNotes": "Scoped README links only; no live price language."
+}

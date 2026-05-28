@@ -1,0 +1,124 @@
+{
+  "guides": [
+    {
+      "path": "/headphones",
+      "url": "https://www.betterbuylab.com/headphones",
+      "pageType": "category"
+    },
+    {
+      "path": "/headphones/best-noise-canceling-headphones",
+      "url": "https://www.betterbuylab.com/headphones/best-noise-canceling-headphones",
+      "pageType": "buying-guide"
+    },
+    {
+      "path": "/headphones/best-wireless-earbuds",
+      "url": "https://www.betterbuylab.com/headphones/best-wireless-earbuds",
+      "pageType": "buying-guide"
+    },
+    {
+      "path": "/headphones/best-gaming-headsets",
+      "url": "https://www.betterbuylab.com/headphones/best-gaming-headsets",
+      "pageType": "buying-guide"
+    },
+    {
+      "path": "/audio",
+      "url": "https://www.betterbuylab.com/audio",
+      "pageType": "category"
+    },
+    {
+      "path": "/audio/best-soundbars",
+      "url": "https://www.betterbuylab.com/audio/best-soundbars",
+      "pageType": "buying-guide"
+    }
+  ],
+  "productNotes": [
+    {
+      "path": "/reviews/anker-soundcore-p31i",
+      "url": "https://www.betterbuylab.com/reviews/anker-soundcore-p31i"
+    },
+    {
+      "path": "/reviews/anker-soundcore-space-a40",
+      "url": "https://www.betterbuylab.com/reviews/anker-soundcore-space-a40"
+    },
+    {
+      "path": "/reviews/anker-soundcore-space-q45",
+      "url": "https://www.betterbuylab.com/reviews/anker-soundcore-space-q45"
+    },
+    {
+      "path": "/reviews/apple-airpods-max-2",
+      "url": "https://www.betterbuylab.com/reviews/apple-airpods-max-2"
+    },
+    {
+      "path": "/reviews/apple-airpods-pro-3",
+      "url": "https://www.betterbuylab.com/reviews/apple-airpods-pro-3"
+    },
+    {
+      "path": "/reviews/astro-a50-x",
+      "url": "https://www.betterbuylab.com/reviews/astro-a50-x"
+    },
+    {
+      "path": "/reviews/audeze-maxwell-2",
+      "url": "https://www.betterbuylab.com/reviews/audeze-maxwell-2"
+    },
+    {
+      "path": "/reviews/bose-quietcomfort-ultra-headphones-2nd-gen",
+      "url": "https://www.betterbuylab.com/reviews/bose-quietcomfort-ultra-headphones-2nd-gen"
+    },
+    {
+      "path": "/reviews/hyperx-cloud-alpha-wireless",
+      "url": "https://www.betterbuylab.com/reviews/hyperx-cloud-alpha-wireless"
+    },
+    {
+      "path": "/reviews/jbl-bar-1000mk2",
+      "url": "https://www.betterbuylab.com/reviews/jbl-bar-1000mk2"
+    },
+    {
+      "path": "/reviews/nakamichi-shockwafe-wireless",
+      "url": "https://www.betterbuylab.com/reviews/nakamichi-shockwafe-wireless"
+    },
+    {
+      "path": "/reviews/nothing-ear",
+      "url": "https://www.betterbuylab.com/reviews/nothing-ear"
+    },
+    {
+      "path": "/reviews/razer-blackshark-v3-pro",
+      "url": "https://www.betterbuylab.com/reviews/razer-blackshark-v3-pro"
+    },
+    {
+      "path": "/reviews/sennheiser-hd-560s-mic",
+      "url": "https://www.betterbuylab.com/reviews/sennheiser-hd-560s-mic"
+    },
+    {
+      "path": "/reviews/sennheiser-hdb-630",
+      "url": "https://www.betterbuylab.com/reviews/sennheiser-hdb-630"
+    },
+    {
+      "path": "/reviews/sonos-arc-ultra",
+      "url": "https://www.betterbuylab.com/reviews/sonos-arc-ultra"
+    },
+    {
+      "path": "/reviews/sonos-beam-gen-2",
+      "url": "https://www.betterbuylab.com/reviews/sonos-beam-gen-2"
+    },
+    {
+      "path": "/reviews/sony-wf-1000xm6",
+      "url": "https://www.betterbuylab.com/reviews/sony-wf-1000xm6"
+    },
+    {
+      "path": "/reviews/sony-wh-1000xm4",
+      "url": "https://www.betterbuylab.com/reviews/sony-wh-1000xm4"
+    },
+    {
+      "path": "/reviews/sony-wh-1000xm6",
+      "url": "https://www.betterbuylab.com/reviews/sony-wh-1000xm6"
+    },
+    {
+      "path": "/reviews/steelseries-arctis-nova-7-wireless",
+      "url": "https://www.betterbuylab.com/reviews/steelseries-arctis-nova-7-wireless"
+    },
+    {
+      "path": "/reviews/technics-eah-az100",
+      "url": "https://www.betterbuylab.com/reviews/technics-eah-az100"
+    }
+  ]
+}

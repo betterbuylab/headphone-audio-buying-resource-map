@@ -1,31 +1,27 @@
 {
   "repoName": "headphone-audio-buying-resource-map",
-  "description": "Maps noise-canceling headphones, wireless earbuds, gaming headsets, soundbars, and audio comfort trade-offs.",
+  "shortDescription": "Buyer-fit resource map for headphones, earbuds, gaming headsets, soundbars, comfort, calls, travel, and audio trade-offs.",
+  "description": "Buyer-fit resource map for headphones, earbuds, gaming headsets, soundbars, comfort, calls, travel, and audio trade-offs.",
   "homepage": "https://www.betterbuylab.com/headphones",
   "topics": [
+    "betterbuylab",
+    "buying-guides",
+    "product-research",
     "headphones",
+    "earbuds",
     "noise-canceling",
-    "wireless-earbuds",
     "gaming-headset",
     "soundbar",
-    "buying-guides",
-    "betterbuylab",
+    "buyer-fit",
     "audio"
   ],
   "visibility": "public",
   "pinnedRecommendation": false,
+  "profilePurpose": "Headphone and TV-audio upgrade maps including soundbar hub routes.",
   "primaryWebsitePages": [
     "/headphones",
-    "/headphones/best-noise-canceling-headphones",
-    "/headphones/best-wireless-earbuds",
-    "/headphones/best-gaming-headsets",
     "/audio",
     "/audio/best-soundbars"
   ],
-  "siblingRepos": [
-    "better-buy-lab-resources",
-    "tv-buying-guide-resource-map",
-    "home-theater-projector-resource-map"
-  ],
-  "complianceNotes": "Scoped README links only; no live price language."
+  "complianceNotes": "No live price or lab-score language on mapped guides."
 }
